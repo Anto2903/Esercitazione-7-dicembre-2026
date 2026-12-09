@@ -10,12 +10,11 @@ public class ListaNomi {
 	
 	public void inserisciNomi() { 
 		System.out.println("Inserisci qui i nomi dei tuoi familiari (scrivi stop quando hai finito)");
-		String nomi = input.nextLine();
 		
 		while (true) { 
-			nomi = "";
+			String nomi = input.nextLine();
 			
-			if (nomi == stop) { // se nomi è uguale a stop il ciclo deve interrompersi
+			if (nomi.equalsIgnoreCase("stop")) { // se nomi è uguale a stop il ciclo deve interrompersi
 					System.out.println("Sei arrivata/o alla fine della lista");
 					break; // interrompe il ciclo 
 					
